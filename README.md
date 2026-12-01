@@ -1,6 +1,8 @@
 # Jason Duval
 
-Jason Duval by Dopamine Studios is a free, open-source Discord bot for
+yea ok Lu.
+
+Unofficial GTA VI parody bot that seldomly replies with one of eight dry replies at random, just like Jason Duval.
 
 A **Dopamine Studios** Project.
 
