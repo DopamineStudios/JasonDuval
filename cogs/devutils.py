@@ -22,7 +22,7 @@ class DevUtils(commands.Cog):
             title=f"Server List ({len(guilds)} total)",
             data=data,
             per_page=10,
-            colour=discord.Colour(0xf7c22b)
+            colour=discord.Colour(0xCFA176)
         )
 
         await interaction.response.send_message(
