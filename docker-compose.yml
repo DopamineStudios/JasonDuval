@@ -1,0 +1,9 @@
+services:
+  jasonduval:
+    build: .
+    container_name: jasonduval-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./discord.log:/app/discord.log

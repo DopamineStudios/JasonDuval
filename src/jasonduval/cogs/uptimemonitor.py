@@ -5,7 +5,7 @@ import asyncio
 import aiohttp
 from discord.ext import commands, tasks
 
-from config import HEARTBEAT_URL
+from jasonduval.core.config import HEARTBEAT_URL
 
 
 class StatusHeartbeat(commands.Cog):
